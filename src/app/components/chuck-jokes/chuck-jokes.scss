@@ -1,0 +1,63 @@
+.joke-card {
+    background-color: rgba(12, 15, 22, 0.8);
+    border: 1px solid #ff00ff;
+    border-radius: 10px;
+    padding: 40px;
+    width: 100%;
+    max-width: 600px;
+    box-shadow: 0 0 20px rgba(255, 0, 255, 0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    min-height: 200px;
+    justify-content: center;
+}
+
+.joke-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+
+    .chuck-icon {
+        width: 60px;
+        height: 60px;
+        filter: drop-shadow(0 0 5px #ff00ff);
+    }
+
+    p {
+        font-size: 1.5em;
+        color: #fff;
+        font-style: italic;
+        line-height: 1.5;
+        text-shadow: 0 0 5px rgba(255, 255, 255, 0.5);
+        margin: 0;
+    }
+}
+
+.loading {
+    color: #00ffff;
+    font-size: 1.2em;
+    animation: pulse 1.5s infinite;
+}
+
+.error-msg {
+    color: #ff0055;
+    font-size: 1.2em;
+    text-shadow: 0 0 5px #ff0055;
+}
+
+@keyframes pulse {
+    0% {
+        opacity: 0.5;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0.5;
+    }
+}

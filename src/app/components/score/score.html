@@ -1,0 +1,25 @@
+<div class="page-container">
+    <h2>Tableau des Scores (Derniers 10)</h2>
+
+    <div class="scores-table-container">
+        <table class="scores-table">
+            <thead>
+                <tr>
+                    <th>Jeu</th>
+                    <th>Score</th>
+                    <th>Date</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr *ngFor="let score of scores">
+                    <td>{{ score.game }}</td>
+                    <td class="score-value">{{ score.score }}</td>
+                    <td>{{ score.date | date:'short' }}</td>
+                </tr>
+                <tr *ngIf="scores.length === 0">
+                    <td colspan="3" class="no-scores">Aucun score enregistré</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

@@ -1,0 +1,17 @@
+<div class="page-container">
+    <h2>Tic Tac Toe</h2>
+
+    <div class="game-status">
+        <div *ngIf="winner" class="winner">Vainqueur: {{ winner }} !</div>
+        <div *ngIf="draw && !winner" class="draw">Match Nul !</div>
+        <div *ngIf="!winner && !draw" class="turn">Tour de: {{ currentPlayer }}</div>
+        <button (click)="restart()" class="glow-button small">Recommencer</button>
+    </div>
+
+    <div class="board">
+        <div *ngFor="let cell of board; let i = index" class="cell" [class.x]="cell === 'X'" [class.o]="cell === 'O'"
+            (click)="makeMove(i)">
+            {{ cell }}
+        </div>
+    </div>
+</div>

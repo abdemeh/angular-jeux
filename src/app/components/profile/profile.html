@@ -1,0 +1,38 @@
+<div class="page-container">
+    <h2>Profil Utilisateur</h2>
+
+    <div class="profile-card">
+        <div class="profile-header">
+            <div class="avatar">
+                {{ username.charAt(0).toUpperCase() }}
+            </div>
+            <h3>{{ username }}</h3>
+        </div>
+
+        <div class="profile-details">
+            <div class="input-group">
+                <label>Nom d'utilisateur</label>
+                <input [(ngModel)]="username" type="text" readonly>
+            </div>
+            <div class="input-group">
+                <label>Mot de passe</label>
+                <input [(ngModel)]="username" type="password" readonly>
+            </div>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <h4>Memory</h4>
+                <span class="score">{{ scoreService.getTotalScore('Memory') }} pts</span>
+            </div>
+            <div class="stat-card">
+                <h4>Chuck Jokes</h4>
+                <span class="score">{{ scoreService.getTotalScore('Chuck') }} pts</span>
+            </div>
+            <div class="stat-card">
+                <h4>Tic Tac Toe</h4>
+                <span class="score">{{ scoreService.getTotalScore('TicTacToe') }} pts</span>
+            </div>
+        </div>
+    </div>
+</div>

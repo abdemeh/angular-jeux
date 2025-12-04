@@ -1,0 +1,31 @@
+<div class="page-container">
+    <h2>Memory Game</h2>
+
+    <div class="game-info">
+        <div class="info-item">
+            <span>Temps:</span>
+            <span class="value">{{ gameService.formatTime((gameService.timer$ | async) || 0) }}</span>
+        </div>
+        <div class="info-item">
+            <span>Coups:</span>
+            <span class="value">{{ gameService.moves$ | async }}</span>
+        </div>
+        <div class="info-item">
+            <span>Score:</span>
+            <span class="value">{{ gameService.score$ | async }}</span>
+        </div>
+        <button (click)="restart()" class="glow-button small">Recommencer</button>
+    </div>
+
+    <div class="cards-grid">
+        <div *ngFor="let card of gameService.cards$ | async" class="card" [class.flipped]="card.isFlipped"
+            [class.matched]="card.isMatched" (click)="gameService.flipCard(card)">
+            <div class="card-inner">
+                <div class="card-front">?</div>
+                <div class="card-back">
+                    <img [src]="card.imagePath" alt="Memory Card">
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

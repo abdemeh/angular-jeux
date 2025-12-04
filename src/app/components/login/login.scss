@@ -1,0 +1,51 @@
+.login-form {
+    background-color: rgba(12, 15, 22, 0.8);
+    padding: 40px;
+    border-radius: 10px;
+    border: 1px solid #00ffff;
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    max-width: 400px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: left;
+
+    label {
+        color: #00ffff;
+        font-family: 'Bricolage Grotesque', sans-serif;
+    }
+
+    input {
+        background-color: #1a1f2e;
+        border: 1px solid #00ffff;
+        border-radius: 5px;
+        padding: 10px;
+        color: #fff;
+        font-family: 'Stack Sans Headline', sans-serif;
+        outline: none;
+        transition: all 0.3s ease;
+
+        &:focus {
+            box-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+        }
+    }
+}
+
+.error {
+    color: #ff0055;
+    text-shadow: 0 0 5px #ff0055;
+}
+
+.hint {
+    font-size: 0.8em;
+    color: #a0a0a0;
+    margin-top: 10px;
+    font-style: italic;
+}

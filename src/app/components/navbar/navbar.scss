@@ -1,0 +1,67 @@
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: rgba(12, 15, 22, 0.9);
+    border-bottom: 1px solid #00ffff;
+    box-shadow: 0 0 15px rgba(0, 255, 255, 0.2);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-family: 'Bricolage Grotesque', sans-serif;
+    font-size: 1.5em;
+    color: #00ffff;
+    text-shadow: 0 0 10px rgba(0, 255, 255, 0.8);
+    font-weight: bold;
+}
+
+.links {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+
+    a {
+        text-decoration: none;
+        color: #a0a0a0;
+        font-family: 'Stack Sans Headline', sans-serif;
+        font-size: 1.1em;
+        transition: all 0.3s ease;
+        padding: 5px 10px;
+        border-radius: 5px;
+
+        &:hover {
+            color: #fff;
+            text-shadow: 0 0 5px #fff;
+        }
+
+        &.active {
+            color: #ff00ff;
+            text-shadow: 0 0 10px #ff00ff;
+            border: none;
+            background-color: transparent;
+        }
+    }
+}
+
+.logout-btn {
+    background: transparent;
+    border: none;
+    color: #ff0055;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: 'Stack Sans Headline', sans-serif;
+    font-size: 1.1em;
+    transition: all 0.3s ease;
+
+    &:hover {
+        color: #fff;
+        text-shadow: 0 0 10px #ff0055;
+        background-color: transparent;
+        box-shadow: none;
+    }
+}

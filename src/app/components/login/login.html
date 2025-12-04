@@ -1,0 +1,16 @@
+<div class="page-container">
+  <h2>Connexion</h2>
+  <div class="login-form">
+    <div class="input-group">
+      <label for="username">Nom d'utilisateur</label>
+      <input type="text" id="username" [(ngModel)]="username" name="username" placeholder="Nom d'utilisateur">
+    </div>
+    <div class="input-group">
+      <label for="password">Mot de passe</label>
+      <input type="password" id="password" [(ngModel)]="password" name="password" placeholder="Mot de passe">
+    </div>
+    <div *ngIf="error" class="error">{{ error }}</div>
+    <button (click)="login()" class="glow-button">Se connecter</button>
+    <p class="hint">*Les identifiants de connexion sont admin admin (C'est évident)</p>
+  </div>
+</div>

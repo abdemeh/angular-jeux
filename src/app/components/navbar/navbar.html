@@ -1,0 +1,12 @@
+<nav>
+    <div class="logo">ANGULAR JEUX</div>
+    <div class="links" *ngIf="authService.isLoggedIn$ | async">
+        <a routerLink="/home" routerLinkActive="active">Accueil</a>
+        <a routerLink="/memory-game" routerLinkActive="active">Memory</a>
+        <a routerLink="/chuck-jokes" routerLinkActive="active">Chuck Jokes</a>
+        <a routerLink="/tic-tac-toe" routerLinkActive="active">Tic Tac Toe</a>
+        <a routerLink="/profile" routerLinkActive="active">Profil</a>
+        <a routerLink="/score" routerLinkActive="active">Score</a>
+        <button (click)="logout()" class="logout-btn">Déconnexion</button>
+    </div>
+</nav>

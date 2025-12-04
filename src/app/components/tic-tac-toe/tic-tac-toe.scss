@@ -1,0 +1,76 @@
+.game-status {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 30px;
+    background-color: rgba(12, 15, 22, 0.8);
+    padding: 15px 30px;
+    border-radius: 10px;
+    border: 1px solid #00ffff;
+    box-shadow: 0 0 15px rgba(0, 255, 255, 0.2);
+    align-items: center;
+    font-size: 1.5em;
+    color: #fff;
+    font-family: 'Bricolage Grotesque', sans-serif;
+}
+
+.winner {
+    color: #00ff00;
+    text-shadow: 0 0 10px #00ff00;
+}
+
+.draw {
+    color: #ffff00;
+    text-shadow: 0 0 10px #ffff00;
+}
+
+.turn {
+    color: #00ffff;
+    text-shadow: 0 0 10px #00ffff;
+}
+
+.glow-button.small {
+    padding: 10px 20px;
+    font-size: 0.8em;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    background-color: rgba(12, 15, 22, 0.8);
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #00ffff;
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+}
+
+.cell {
+    width: 100px;
+    height: 100px;
+    background-color: #1a1f2e;
+    border: 2px solid #00ffff;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: 'Bricolage Grotesque', sans-serif;
+
+    &:hover {
+        background-color: rgba(0, 255, 255, 0.1);
+        box-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+    }
+
+    &.x {
+        color: #ff00ff;
+        text-shadow: 0 0 10px #ff00ff;
+    }
+
+    &.o {
+        color: #00ffff;
+        text-shadow: 0 0 10px #00ffff;
+    }
+}

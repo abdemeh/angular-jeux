@@ -1,0 +1,18 @@
+<div class="page-container">
+    <h2>Chuck Norris Jokes</h2>
+
+    <div class="joke-card">
+        <div *ngIf="!loading && error" class="error-msg">
+            Impossible de charger la blague. Chuck Norris a bloqué l'internet.
+        </div>
+
+        <div *ngIf="!loading && !error && joke" class="joke-content">
+            <img [src]="joke.icon_url" alt="Chuck Icon" class="chuck-icon">
+            <p>"{{ joke.value }}"</p>
+        </div>
+
+        <button (click)="loadJoke()" class="glow-button" [disabled]="loading">
+            {{ loading ? 'Regénérer' : 'Regénérer' }}
+        </button>
+    </div>
+</div>
