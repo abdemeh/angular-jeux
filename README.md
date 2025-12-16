@@ -2,6 +2,12 @@
 
 Bienvenue dans **Angular Jeux**, la seule application validée par Chuck Norris lui-même. Si tu vois une erreur 404, c'est que Chuck Norris a décidé que la page ne méritait pas d'exister.
 
+## 🌍 Live Demo (Prends tes lunettes de soleil)
+
+C'est ici que la magie opère (ou pas) : [**CLIQUE ICI SI TU L'OSES**](https://abdemeh.github.io/angular-jeux/)
+
+*Attention : Risque élevé de procrastination.*
+
 ## 🚀 Fonctionnalités Légendaires
 
 ### 🤠 Chuck Norris Jokes
